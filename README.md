@@ -14,7 +14,8 @@ A simple command-line calculator built with Python to handle advanced mathematic
 ##  Built With
 * Python 3.12
 
-## 💻 How to Run It
+## 💻 How to Run It.
+
 1. Ensure you have Python installed on your computer.
 2. Download or clone this repository.
 3. Open your terminal or command prompt.
